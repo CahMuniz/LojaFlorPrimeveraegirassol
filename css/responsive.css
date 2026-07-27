@@ -1,0 +1,674 @@
+/* =====================================
+   BLOOM GARDEN
+   RESPONSIVE.CSS
+   Ajustes para dispositivos móveis
+   ===================================== */
+
+
+
+/* =====================================
+   DESKTOP GRANDE
+   Acima de 1200px
+   ===================================== */
+
+
+@media (min-width:1200px) {
+
+
+    .hero h1 {
+
+        font-size: 4rem;
+
+    }
+
+
+    .container {
+
+        max-width: 1140px;
+
+    }
+
+
+    #listaProdutos .card img {
+
+        height: 280px;
+
+    }
+
+
+}
+
+
+
+
+
+
+
+/* =====================================
+   NOTEBOOK
+   992px até 1199px
+   ===================================== */
+
+
+@media(max-width:1199px) {
+
+
+
+    .hero h1 {
+
+        font-size: 3rem;
+
+    }
+
+
+
+    .navbar-brand {
+
+        font-size: 1.3rem;
+
+    }
+
+
+
+    .card-title {
+
+        font-size: 1.1rem;
+
+    }
+
+
+
+}
+
+
+
+
+
+
+
+
+/* =====================================
+   TABLETS
+   768px até 991px
+   ===================================== */
+
+
+@media(max-width:991px) {
+
+
+
+    /* Navbar Bootstrap */
+
+    .navbar-collapse {
+
+        background: white;
+
+        padding: 20px;
+
+        margin-top: 10px;
+
+        border-radius: 15px;
+
+        box-shadow: 0 5px 20px rgba(0, 0, 0, .1);
+
+    }
+
+
+
+
+
+    .nav-item {
+
+        padding: 8px 0;
+
+    }
+
+
+
+
+
+    /* Hero */
+
+
+    .hero {
+
+        min-height: auto;
+
+        padding-top: 120px;
+
+        padding-bottom: 50px;
+
+    }
+
+
+
+    .hero h1 {
+
+        font-size: 2.8rem;
+
+    }
+
+
+
+    .hero img {
+
+        margin-top: 40px;
+
+    }
+
+
+
+
+
+    /* Produtos */
+
+
+    #listaProdutos .col-md-4 {
+
+        margin-bottom: 25px;
+
+    }
+
+
+
+
+
+    /* Produto detalhe */
+
+
+    #imagemProduto {
+
+        width: 100%;
+
+    }
+
+
+
+
+
+    /* Carrinho */
+
+
+    .table-responsive {
+
+        overflow-x: auto;
+
+    }
+
+
+
+
+
+}
+
+
+
+
+
+/* =====================================
+   CELULAR GRANDE
+   576px até 767px
+   ===================================== */
+
+
+@media(max-width:767px) {
+
+
+
+    body {
+
+        overflow-x: hidden;
+
+    }
+
+
+
+
+
+    /* Navbar */
+
+
+    .navbar {
+
+        padding: 15px;
+
+    }
+
+
+
+
+
+    .navbar-brand {
+
+        font-size: 1.2rem;
+
+    }
+
+
+
+
+
+    /* Banner */
+
+
+    .hero h1 {
+
+        font-size: 2.2rem;
+
+    }
+
+
+
+    .hero p {
+
+        font-size: 1rem;
+
+    }
+
+
+
+
+
+    /* Botões */
+
+
+    .hero .btn {
+
+        width: 100%;
+
+        margin-bottom: 15px;
+
+    }
+
+
+
+
+
+    /* Cards */
+
+
+    .card {
+
+        margin-bottom: 20px;
+
+    }
+
+
+
+
+
+    .card:hover {
+
+        transform: none;
+
+    }
+
+
+
+
+
+    #listaProdutos img {
+
+        height: 220px;
+
+    }
+
+
+
+
+
+    /* Categorias */
+
+
+    section h2 {
+
+        font-size: 1.8rem;
+
+    }
+
+
+
+
+
+    /* Produto */
+
+
+    .col-lg-6 h1 {
+
+        font-size: 2rem;
+
+    }
+
+
+
+
+
+    /* Formulários */
+
+
+    .form-control,
+    .form-select {
+
+        font-size: .95rem;
+
+    }
+
+
+
+
+
+    /* Footer */
+
+
+    footer {
+
+        padding: 30px 15px;
+
+    }
+
+
+
+
+
+}
+
+
+
+
+
+/* =====================================
+   CELULAR PEQUENO
+   Até 575px
+   ===================================== */
+
+
+@media(max-width:575px) {
+
+
+
+    .container {
+
+        padding-left: 15px;
+
+        padding-right: 15px;
+
+    }
+
+
+
+
+
+    /* Hero */
+
+
+    .hero {
+
+        padding-top: 100px;
+
+    }
+
+
+
+    .hero h1 {
+
+        font-size: 1.9rem;
+
+    }
+
+
+
+
+
+    .hero .lead {
+
+        font-size: .95rem;
+
+    }
+
+
+
+
+
+    /* Banner páginas */
+
+
+    .bg-success h1 {
+
+        font-size: 2rem;
+
+    }
+
+
+
+
+
+    /* Produtos */
+
+
+    #listaProdutos .card img {
+
+        height: 200px;
+
+    }
+
+
+
+
+
+    .produto-preco {
+
+        font-size: 1.1rem;
+
+    }
+
+
+
+
+
+    /* Carrinho */
+
+
+    #listaCarrinho img {
+
+        width: 80px;
+
+        height: 80px;
+
+    }
+
+
+
+
+
+    /* Login e Cadastro */
+
+
+    .card-body {
+
+        padding: 25px !important;
+
+    }
+
+
+
+
+
+    .display-3 {
+
+        font-size: 3rem;
+
+    }
+
+
+
+
+
+    /* Contato */
+
+
+    .input-group {
+
+        flex-wrap: nowrap;
+
+    }
+
+
+
+
+
+    /* Botão topo */
+
+
+    #btnTopo {
+
+        width: 45px;
+
+        height: 45px;
+
+    }
+
+
+
+
+
+}
+
+
+
+
+
+/* =====================================
+   TELAS MUITO PEQUENAS
+   Até 360px
+   ===================================== */
+
+
+@media(max-width:360px) {
+
+
+
+    .hero h1 {
+
+        font-size: 1.6rem;
+
+    }
+
+
+
+
+
+    .navbar-brand {
+
+        font-size: .95rem;
+
+    }
+
+
+
+
+
+    .btn {
+
+        font-size: .85rem;
+
+    }
+
+
+
+
+
+    .card-body {
+
+        padding: 15px !important;
+
+    }
+
+
+
+
+
+    footer h5 {
+
+        font-size: 1rem;
+
+    }
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+/* =====================================
+   LANDSCAPE MOBILE
+   Celular deitado
+   ===================================== */
+
+
+@media(max-height:500px) and (orientation:landscape) {
+
+
+
+    .hero {
+
+        min-height: auto;
+
+        padding-top: 90px;
+
+    }
+
+
+
+    .hero img {
+
+        max-height: 300px;
+
+        object-fit: cover;
+
+    }
+
+
+
+}
+
+
+
+
+
+
+
+
+/* =====================================
+   IMPRESSÃO
+   ===================================== */
+
+
+@media print {
+
+
+    .navbar,
+    footer,
+    .btn,
+    #btnTopo {
+
+        display: none !important;
+
+    }
+
+
+
+    body {
+
+        background: white;
+
+    }
+
+
+}
